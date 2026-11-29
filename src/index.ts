@@ -214,7 +214,7 @@ server.registerTool(
       "Get reels from public Facebook Pages. Returns one row per reel with plays, reactions, comments, shares, caption, date, length, and link.",
     annotations: {
       title: "Get Facebook Page reels",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
