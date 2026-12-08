@@ -1,0 +1,25 @@
+{
+  "name": "mcp-facebook-reels-scraper",
+  "version": "1.0.4",
+  "description": "MCP server for Facebook Reels Scraper: reels from public Facebook Pages with plays and engagement.",
+  "mcpServers": {
+    "mcp-facebook-reels-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-facebook-reels-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
