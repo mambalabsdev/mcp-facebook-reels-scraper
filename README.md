@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Facebook Reels Scraper actor on Apify. Public Facebook Page reels with plays, as rows.
 
+![Facebook Reels Scraper output sample](docs/screenshots/facebook-reels-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
