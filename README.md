@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Facebook Reels Scraper actor on Apify. Public F
 
 ## What it does
 
-Takes public Facebook Page names or addresses and returns one row per reel with plays, reactions, comments, shares, caption, date, length, and link.
+Takes public Facebook Page names or addresses and returns one row per reel with plays, reactions, comments, shares, caption, date, length, and link, plus `engagement_rate_pct` (reactions, comments, and shares per play), `engagement_total`, and `plays_per_day`.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
